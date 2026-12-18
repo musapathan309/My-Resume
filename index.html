@@ -1,248 +1,540 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musa Pathan | Cloud & Python Developer</title>
 
-    <title>My Resume | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f6f9;
-            color: #333;
-            line-height: 1.6;
-        }
+:root {
+    --blue: #38bdf8;
+    --dark: #080d18;
+    --card: #111827;
+    --muted: #94a3b8;
+}
 
-        header {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 45px 20px;
-        }
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--dark);
+    color: #e5e7eb;
+    line-height: 1.7;
+}
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 8px;
-        }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: rgba(8,13,24,.95);
+    border-bottom: 1px solid #1e293b;
+    backdrop-filter: blur(12px);
+}
 
-        header p {
-            font-size: 17px;
-            color: #cbd5e1;
-        }
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: white;
+}
 
-        nav {
-            background: #1e293b;
-            text-align: center;
-            padding: 15px;
-        }
+.logo span, .section-title span {
+    color: var(--blue);
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 15px;
-        }
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
 
-        nav a:hover {
-            color: #38bdf8;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-
-        section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-
-        h2 {
-            color: #172554;
-            border-bottom: 2px solid #38bdf8;
-            padding-bottom: 8px;
-            margin-bottom: 15px;
-        }
-
-        ul {
-            padding-left: 22px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .project {
-            margin-bottom: 15px;
-        }
-
-        .contact a {
-            color: #2563eb;
-            text-decoration: none;
-        }
-
-        footer {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 28px;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
-        }
-
-
-
-.download-btn {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background: #38bdf8;
-    color: #172554;
+nav a {
     text-decoration: none;
-    font-weight: bold;
-    border-radius: 6px;
-    transition: 0.3s;
+    color: #cbd5e1;
+    font-size: 14px;
+    transition: .3s;
 }
 
-.download-btn:hover {
-    background: white;
-    transform: translateY(-2px);
+nav a:hover {
+    color: var(--blue);
 }
 
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+}
 
-    </style>
+.hero-text {
+    max-width: 650px;
+}
+
+.welcome {
+    color: var(--blue);
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: white;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-text p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 560px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: #08111f;
+}
+
+.secondary {
+    border: 1px solid var(--blue);
+    color: var(--blue);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(56,189,248,.2);
+}
+
+.profile {
+    width: 310px;
+    height: 370px;
+    flex-shrink: 0;
+    border: 2px solid var(--blue);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 45px rgba(56,189,248,.15);
+    background: #111827;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.section-title p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid #243247;
+    border-radius: 14px;
+    padding: 28px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.about-text {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.education-grid,
+.skills-grid,
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card .tag {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.skill {
+    text-align: center;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.skill span {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.project-number {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.project-tech {
+    margin-top: 15px;
+    color: var(--blue);
+    font-size: 12px;
+}
+
+.contact-card {
+    text-align: center;
+}
+
+.contact-card p {
+    margin: 12px 0;
+    color: var(--muted);
+}
+
+.contact-card a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.visitors {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    border-top: 1px solid #243247;
+}
+
+.visitors h3 {
+    color: white;
+}
+
+#visitor-count {
+    color: var(--blue);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid #1e293b;
+    font-size: 13px;
+}
+
+@media(max-width: 800px) {
+    nav {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .profile {
+        width: 250px;
+        height: 290px;
+    }
+
+    .education-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 450px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Musa Feroz Pathan</h1>
-        <p>Fresher | Python Developer | Cloud Computing Enthusiast</p>
+<nav>
+    <div class="logo">Musa<span>.</span></div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-        <a href="resume.pdf" download="Musa_Pathan_Resume.pdf"
-       class="download-btn">
-        Download My Resume
-    </a>
-    </header>
+<section class="hero">
+    <div class="hero-text">
+        <div class="welcome">WELCOME TO MY PORTFOLIO</div>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <h1>Hi, I'm <span>Musa Pathan</span></h1>
 
-    <div class="container">
-
-        <section id="about">
-            <h2>About Me:</h2>
-            <p>
-                I am a passionate and motivated fresher interested in
-                technology, Python programming, and cloud computing.
-                I enjoy learning new technologies and developing
-                practical solutions through programming.
-                I also love to experience new things or skills
-            </p>
-        </section>
-
-        <section id="education">
-            <h2>Education</h2>
-
-            <h3>FYMSc Computer Science</h3>
-            <p>Savitri Bai Phule Pune University</p>
-
-            <h3>BSc Computer Science</h3>
-            <p>I have completed my degree from Savitri Bai Phule Pune University</p>
-        </section>
-
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <ul>
-                <li>Python Programming</li>
-                <li>HTML and CSS</li>
-                <li>AWS Cloud Computing</li>
-                <li>AWS S3</li>
-                <li>Boto3 (Python AWS SDK)</li>
-            </ul>
-        </section>
-
-        
-<section id="projects">
-    <h2>Projects & Practical Work</h2>
-
-    <div class="project">
-        <h3>1. AWS S3 Bucket Creation Using Boto3</h3>
         <p>
-            Created an Amazon S3 bucket using Python and the
-            Boto3 library. Configured AWS credentials and
-            connected Python with AWS services.
+            Fresher | Python Developer | Cloud Computing Enthusiast.
+            Passionate about AWS, Python programming and building
+            practical technology solutions.
         </p>
-        <p><strong>Technologies:</strong> Python, AWS S3, Boto3</p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore My Work</a>
+
+            <a href="resume.pdf"
+               download="Musa_Pathan_Resume.pdf"
+               class="btn secondary">
+               Download Resume
+            </a>
+        </div>
     </div>
 
-    <div class="project">
-        <h3>2. File Upload to AWS S3 Using Python</h3>
-        <p>
-            Developed a Python script in Visual Studio Code
-            to upload a locally created text file to an
-            Amazon S3 bucket using Boto3.
-        </p>
-        <p><strong>Technologies:</strong> Python, Boto3, AWS S3, VS Code</p>
+    <div class="profile">
+        <img
+  src="https://raw.githubusercontent.com/musapathan309/My-Resume/main/profile.jpg"
+  alt="Musa Pathan - Profile Photo">
     </div>
-
-    <div class="project">
-        <h3>3. AWS S3 Bucket and Object Management</h3>
-        <p>
-            Practiced creating S3 buckets, managing objects,
-            and performing file upload operations through
-            Python automation.
-        </p>
-        <p><strong>Technologies:</strong> AWS, Python, Boto3</p>
-    </div>
-
 </section>
 
-        <section id="contact" class="contact">
-            <h2>Contact Me</h2>
-
-            <p>Email: musapathan309@gmail.com</p>
-            <p>Phone: +91 7559325195</p>
-            <p>Location: 353-Ghorpade Peth,Pune, Maharashtra</p>
-        </section>
-
+<section class="container" id="about">
+    <div class="section-title">
+        <h2>About <span>Me</span></h2>
+        <p>A little introduction</p>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Musa Pathan. All Rights Reserved.</p>
-    </footer>
+    <div class="card">
+        <p class="about-text">
+            I am a motivated Computer Science student interested in
+            Python programming, AWS Cloud Computing and technology.
 
-    <div style="text-align:center; padding:20px; color:white;">
+            I enjoy learning new skills, experimenting with cloud
+            services and developing practical solutions through
+            programming.
+
+            My goal is to grow as a cloud and software professional
+            while continuously improving my technical abilities.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="education">
+    <div class="section-title">
+        <h2>My <span>Education</span></h2>
+        <p>Academic background</p>
+    </div>
+
+    <div class="education-grid">
+        <div class="card">
+            <span class="tag">POSTGRADUATE</span>
+            <h3>FYMSc Computer Science</h3>
+            <p>Savitribai Phule Pune University</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">GRADUATE</span>
+            <h3>BSc Computer Science</h3>
+            <p>Completed from Savitribai Phule Pune University</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="skills">
+    <div class="section-title">
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies I work with</p>
+    </div>
+
+    <div class="skills-grid">
+        <div class="card skill"><span>🐍</span>Python</div>
+        <div class="card skill"><span>☁️</span>AWS Cloud</div>
+        <div class="card skill"><span>🪣</span>Amazon S3</div>
+        <div class="card skill"><span>⚙️</span>Boto3</div>
+        <div class="card skill"><span>🌐</span>HTML & CSS</div>
+        <div class="card skill"><span>💻</span>VS Code</div>
+    </div>
+</section>
+
+<section class="container" id="projects">
+    <div class="section-title">
+        <h2>My <span>Projects</span></h2>
+        <p>Practical learning and implementation</p>
+    </div>
+
+    <div class="projects-grid">
+        <div class="card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>AWS S3 Bucket Creation Using Boto3</h3>
+            <p>
+                Created an Amazon S3 bucket using Python and
+                Boto3. Configured AWS credentials and connected
+                Python with AWS services.
+            </p>
+            <div class="project-tech">Python | AWS S3 | Boto3</div>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>File Upload to AWS S3</h3>
+            <p>
+                Developed a Python script to upload locally
+                created files to an Amazon S3 bucket using
+                the Boto3 library.
+            </p>
+            <div class="project-tech">Python | Boto3 | AWS S3</div>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>AWS S3 Object Management</h3>
+            <p>
+                Practiced creating buckets, managing objects
+                and performing file upload operations through
+                Python automation.
+            </p>
+            <div class="project-tech">AWS | Python | Boto3</div>
+        </div>
+
+        <div class="card">
+            <div class="project-number">PROJECT 04</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Created and deployed a personal portfolio website
+                using AWS hosting and a GitHub-connected
+                AWS CodePipeline deployment workflow.
+            </p>
+            <div class="project-tech">
+                HTML | CSS | GitHub | AWS CodePipeline
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="contact">
+    <div class="section-title">
+        <h2>Get In <span>Touch</span></h2>
+        <p>Let's connect and grow together</p>
+    </div>
+
+    <div class="card contact-card">
+        <h3>Musa Feroz Pathan</h3>
+
+        <p>Email:
+            <a href="mailto:musapathan309@gmail.com">
+                musapathan309@gmail.com
+            </a>
+        </p>
+
+        <p>Phone: +91 7559325195</p>
+        <p>Location: Pune, Maharashtra, India</p>
+    </div>
+</section>
+
+<div class="visitors">
     <h3>Website Visitors</h3>
     <p id="visitor-count">Loading...</p>
 </div>
+
+<footer>
+    <p>&copy; 2026 Musa Pathan. All Rights Reserved.</p>
+</footer>
 
 <script>
 async function updateVisitorCount() {
@@ -251,10 +543,15 @@ async function updateVisitorCount() {
             "https://a3jz8wfbd2.execute-api.ap-southeast-2.amazonaws.com/prod"
         );
 
+        if (!response.ok) {
+            throw new Error("API request failed");
+        }
+
         const data = await response.json();
 
         document.getElementById("visitor-count").innerText =
             data.total_visitors;
+
     } catch (error) {
         document.getElementById("visitor-count").innerText =
             "Unable to load visitor count";
@@ -266,3 +563,4 @@ updateVisitorCount();
 
 </body>
 </html>
+```
